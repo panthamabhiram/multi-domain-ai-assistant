@@ -1,0 +1,9 @@
+langchain
+chromadb
+streamlit
+pypdf
+sentence-transformers
+langchain-community
+langchain-huggingface
+transformers
+torch
